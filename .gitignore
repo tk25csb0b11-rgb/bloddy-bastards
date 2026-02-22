@@ -1,0 +1,34 @@
+# Godot 4+ specific ignores
+.godot/
+
+# Godot-specific ignores
+*.translation
+
+# Mono-specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+
+# Web export build artifacts
+index.js
+index.wasm
+index.pck
+index.png
+index.png.import
+index.icon.png
+index.icon.png.import
+index.apple-touch-icon.png
+index.apple-touch-icon.png.import
+index.audio.worklet.js
+index.audio.position.worklet.js
+web_export/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+*.swp
+*.swo
+*~
