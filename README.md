@@ -81,7 +81,7 @@ bloddy-brawler/
 1. Install [Godot 4.6](https://godotengine.org/download/)
 2. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/bloddy-brawler.git
+   git clone https://github.com/tk25csb0b11-rgb/bloddy-bastards.git
    ```
 3. Open Godot → **Import** → select `project.godot`
 4. Press **F5** to play
